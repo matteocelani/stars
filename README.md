@@ -4,7 +4,7 @@ An automated, categorized list of my GitHub stars.
 
 This repository uses a GitHub Action to run a Python script daily. The script fetches all my starred repositories and categorizes them by topic, automatically updating this README.
 
-> **149** starred repositories across **12** categories — last updated on **December 05, 2026 at 09:58 UTC**
+> **149** starred repositories across **12** categories — last updated on **December 06, 2026 at 09:40 UTC**
 
 ---
 
@@ -89,7 +89,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone
 - [hasitpbhatt/awesome-ai-apps](https://github.com/hasitpbhatt/awesome-ai-apps) — Curated list of the best AI apps and tools, organized into categories. Verified, hand-picked picks, updated regularly.
 - [SaarthurR/atticus-mac](https://github.com/SaarthurR/atticus-mac) — Fast, free voice assistant for your Mac. No API key. Remembers you and learns your shortcuts. Hold ⌃⌥Space and talk.
-- [morluto/rea](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM
+- [morluto/rea](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [Nutlope/bygga](https://github.com/Nutlope/bygga) — IKEA assembly, step by step: animated, manual-style 3D guides. Scan any paper manual with Together AI.
 - [jasonjmcghee/WebMCP](https://github.com/jasonjmcghee/WebMCP) — Early WebMCP proposal / implementation - since evolved and worked on by much more capable folks that develop the web: https://github.com/webmachinelearning/webmcp
 - [CopilotKit/openfuse](https://github.com/CopilotKit/openfuse) — A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.

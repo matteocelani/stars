@@ -4,7 +4,7 @@ An automated, categorized list of my GitHub stars.
 
 This repository uses a GitHub Action to run a Python script daily. The script fetches all my starred repositories and categorizes them by topic, automatically updating this README.
 
-> **149** starred repositories across **12** categories — last updated on **December 08, 2026 at 12:36 UTC**
+> **150** starred repositories across **12** categories — last updated on **December 09, 2026 at 13:56 UTC**
 
 ---
 
@@ -13,7 +13,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 - [Backend, APIs & Databases](#backend-apis--databases) (3)
 - [Data Science & Analytics](#data-science--analytics) (3)
 - [Developer Tools](#developer-tools) (8)
-- [Frontend & UI](#frontend--ui) (25)
+- [Frontend & UI](#frontend--ui) (26)
 - [Guides, Books & Resources](#guides-books--resources) (4)
 - [Machine Learning & AI](#machine-learning--ai) (48)
 - [Mobile & Desktop Development](#mobile--desktop-development) (11)
@@ -50,6 +50,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 
 ## Frontend & UI
 
+- [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) — Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.
 - [letstri/motion-panels](https://github.com/letstri/motion-panels) — No description provided.
 - [TanStack/router](https://github.com/TanStack/router) — 🤖 A client-first, server-capable, fully type-safe router and full-stack framework for the web (React and more).
 - [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) — UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.

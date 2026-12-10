@@ -4,7 +4,7 @@ An automated, categorized list of my GitHub stars.
 
 This repository uses a GitHub Action to run a Python script daily. The script fetches all my starred repositories and categorizes them by topic, automatically updating this README.
 
-> **150** starred repositories across **12** categories — last updated on **December 09, 2026 at 13:56 UTC**
+> **151** starred repositories across **12** categories — last updated on **December 10, 2026 at 16:08 UTC**
 
 ---
 
@@ -17,7 +17,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 - [Guides, Books & Resources](#guides-books--resources) (4)
 - [Machine Learning & AI](#machine-learning--ai) (48)
 - [Mobile & Desktop Development](#mobile--desktop-development) (11)
-- [Other Projects](#other-projects) (14)
+- [Other Projects](#other-projects) (15)
 - [SEO & Marketing](#seo--marketing) (1)
 - [Security & Privacy](#security--privacy) (7)
 - [Self-Hosting & Home Server](#self-hosting--home-server) (6)
@@ -151,6 +151,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 
 ## Other Projects
 
+- [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck) — A Tiny biped duck robot 🦆 (Rust)
 - [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) — Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing. (Python)
 - [cyberpandino/cluster](https://github.com/cyberpandino/cluster) — Cyberpandino cluster (TypeScript)
 - [cursorcommunityled/credit-checker](https://github.com/cursorcommunityled/credit-checker) — No description provided. (TypeScript)

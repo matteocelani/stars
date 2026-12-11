@@ -4,7 +4,7 @@ An automated, categorized list of my GitHub stars.
 
 This repository uses a GitHub Action to run a Python script daily. The script fetches all my starred repositories and categorizes them by topic, automatically updating this README.
 
-> **151** starred repositories across **12** categories — last updated on **December 10, 2026 at 16:08 UTC**
+> **152** starred repositories across **13** categories — last updated on **December 11, 2026 at 17:21 UTC**
 
 ---
 
@@ -12,6 +12,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 
 - [Backend, APIs & Databases](#backend-apis--databases) (3)
 - [Data Science & Analytics](#data-science--analytics) (3)
+- [DevOps, Cloud & Infrastructure](#devops-cloud--infrastructure) (1)
 - [Developer Tools](#developer-tools) (8)
 - [Frontend & UI](#frontend--ui) (26)
 - [Guides, Books & Resources](#guides-books--resources) (4)
@@ -36,6 +37,10 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 - [loisekk/f1-race-replay](https://github.com/loisekk/f1-race-replay) — An interactive Formula 1 race visualisation and data analysis tool built with Python! 🏎️
 - [br-g/openf1](https://github.com/br-g/openf1) — OpenF1 API - Real-time and historical Formula 1 data
 - [theOehrly/Fast-F1](https://github.com/theOehrly/Fast-F1) — FastF1 is a python package for accessing and analyzing Formula 1 results, schedules, timing data and telemetry
+
+## DevOps, Cloud & Infrastructure
+
+- [ryanbr/noop](https://github.com/ryanbr/noop) — Offline WHOOP companion — pair your strap over Bluetooth, keep all data on your own device. No cloud, no account, no subscription.
 
 ## Developer Tools
 
@@ -109,7 +114,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) — The headless browser for AI agents and web scraping
 - [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) — Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.
 - [bergside/design-md-chrome](https://github.com/bergside/design-md-chrome) — Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on TypeUI
-- [xming521/WeClone](https://github.com/xming521/WeClone) — Build a portrait of your life. Assistants that know you better. Clones that sound more like you.
+- [xming521/WeClone](https://github.com/xming521/WeClone) — AI that feels more human. Clones that sound more like you. Assistants that know you better. 让 AI 更有活人感，让分身更像你，让助手更懂你
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator) — The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. 
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 - [vercel-labs/open-agents](https://github.com/vercel-labs/open-agents) — An open source template for building cloud agents.

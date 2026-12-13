@@ -4,7 +4,7 @@ An automated, categorized list of my GitHub stars.
 
 This repository uses a GitHub Action to run a Python script daily. The script fetches all my starred repositories and categorizes them by topic, automatically updating this README.
 
-> **152** starred repositories across **13** categories — last updated on **December 12, 2026 at 16:15 UTC**
+> **154** starred repositories across **13** categories — last updated on **December 13, 2026 at 15:14 UTC**
 
 ---
 
@@ -16,8 +16,8 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 - [Developer Tools](#developer-tools) (8)
 - [Frontend & UI](#frontend--ui) (26)
 - [Guides, Books & Resources](#guides-books--resources) (4)
-- [Machine Learning & AI](#machine-learning--ai) (48)
-- [Mobile & Desktop Development](#mobile--desktop-development) (11)
+- [Machine Learning & AI](#machine-learning--ai) (49)
+- [Mobile & Desktop Development](#mobile--desktop-development) (12)
 - [Other Projects](#other-projects) (15)
 - [SEO & Marketing](#seo--marketing) (1)
 - [Security & Privacy](#security--privacy) (7)
@@ -91,6 +91,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 
 ## Machine Learning & AI
 
+- [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) — Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.
 - [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil) — AI-native design editor. Open-source Figma alternative.
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) — The best way to control Claude Code, Codex and more from any computer or phone
 - [hasitpbhatt/awesome-ai-apps](https://github.com/hasitpbhatt/awesome-ai-apps) — Curated list of the best AI apps and tools, organized into categories. Verified, hand-picked picks, updated regularly.
@@ -142,6 +143,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 
 ## Mobile & Desktop Development
 
+- [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) — Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.
 - [kamillobinski/thock](https://github.com/kamillobinski/thock) — THOCK your mac keyboard >> new release on 29.11
 - [sindresorhus/KeyboardShortcuts](https://github.com/sindresorhus/KeyboardShortcuts) — ⌨️ Add user-customizable global keyboard shortcuts (hotkeys) to your macOS app in minutes
 - [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) — end to end app store screenshot creation using AI

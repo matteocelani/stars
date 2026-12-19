@@ -4,7 +4,7 @@ An automated, categorized list of my GitHub stars.
 
 This repository uses a GitHub Action to run a Python script daily. The script fetches all my starred repositories and categorizes them by topic, automatically updating this README.
 
-> **155** starred repositories across **13** categories — last updated on **December 18, 2026 at 07:31 UTC**
+> **155** starred repositories across **13** categories — last updated on **December 19, 2026 at 07:13 UTC**
 
 ---
 
@@ -144,7 +144,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 
 ## Mobile & Desktop Development
 
-- [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) — Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.
+- [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) — Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.
 - [kamillobinski/thock](https://github.com/kamillobinski/thock) — THOCK your mac keyboard >> new release on 29.11
 - [sindresorhus/KeyboardShortcuts](https://github.com/sindresorhus/KeyboardShortcuts) — ⌨️ Add user-customizable global keyboard shortcuts (hotkeys) to your macOS app in minutes
 - [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots) — end to end app store screenshot creation using AI

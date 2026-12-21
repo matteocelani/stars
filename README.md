@@ -4,7 +4,7 @@ An automated, categorized list of my GitHub stars.
 
 This repository uses a GitHub Action to run a Python script daily. The script fetches all my starred repositories and categorizes them by topic, automatically updating this README.
 
-> **155** starred repositories across **13** categories — last updated on **December 20, 2026 at 07:23 UTC**
+> **155** starred repositories across **13** categories — last updated on **December 21, 2026 at 08:06 UTC**
 
 ---
 
@@ -116,7 +116,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 - [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) — The headless browser for AI agents and web scraping
 - [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) — Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.
 - [bergside/design-md-chrome](https://github.com/bergside/design-md-chrome) — Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on TypeUI
-- [xming521/WeClone](https://github.com/xming521/WeClone) — AI that feels more human. Clones that sound more like you. Assistants that know you better. 让 AI 更有活人感，让分身更像你，让助手更懂你
+- [xming521/WeClone](https://github.com/xming521/WeClone) — 🧬 Open-source infrastructure for AI Twins. 让分身更像你，让助手更懂你。
 - [backnotprop/plannotator](https://github.com/backnotprop/plannotator) — The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click. 
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) — why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 - [vercel-labs/open-agents](https://github.com/vercel-labs/open-agents) — An open source template for building cloud agents.

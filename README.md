@@ -4,7 +4,7 @@ An automated, categorized list of my GitHub stars.
 
 This repository uses a GitHub Action to run a Python script daily. The script fetches all my starred repositories and categorizes them by topic, automatically updating this README.
 
-> **156** starred repositories across **13** categories — last updated on **December 24, 2026 at 08:02 UTC**
+> **156** starred repositories across **13** categories — last updated on **December 25, 2026 at 08:20 UTC**
 
 ---
 
@@ -58,7 +58,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 - [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) — Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.
 - [letstri/motion-panels](https://github.com/letstri/motion-panels) — No description provided.
 - [TanStack/router](https://github.com/TanStack/router) — 🤖 A client-first, server-capable, fully type-safe router and full-stack framework for the web (React and more).
-- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) — UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
+- [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) — UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.
 - [figitdesign/web-to-figma](https://github.com/figitdesign/web-to-figma) — Convert HTML to editable Figma layers. No plugin needed, just paste.
 - [nrwl/nx-examples](https://github.com/nrwl/nx-examples) — Example repo for Nx workspace
 - [open-circle/formisch](https://github.com/open-circle/formisch) — The lightweight, schema-first, and fully type-safe form library for React, Solid, Vue, Svelte and more.
@@ -197,7 +197,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 - [ngutman/openclaw-ha-addon](https://github.com/ngutman/openclaw-ha-addon) — No description provided.
 - [iptv-org/iptv](https://github.com/iptv-org/iptv) — Collection of publicly available IPTV channels from all over the world
 - [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS) — CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system.
-- [getumbrel/umbrel](https://github.com/getumbrel/umbrel) — An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 300 apps in the Umbrel App Store.
+- [getumbrel/umbrel](https://github.com/getumbrel/umbrel) — An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store.
 
 ## Web3, Blockchain & Crypto
 

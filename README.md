@@ -4,7 +4,7 @@ An automated, categorized list of my GitHub stars.
 
 This repository uses a GitHub Action to run a Python script daily. The script fetches all my starred repositories and categorizes them by topic, automatically updating this README.
 
-> **156** starred repositories across **13** categories — last updated on **December 29, 2026 at 08:57 UTC**
+> **157** starred repositories across **13** categories — last updated on **December 30, 2026 at 08:49 UTC**
 
 ---
 
@@ -17,7 +17,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 - [Frontend & UI](#frontend--ui) (26)
 - [Guides, Books & Resources](#guides-books--resources) (4)
 - [Machine Learning & AI](#machine-learning--ai) (50)
-- [Mobile & Desktop Development](#mobile--desktop-development) (13)
+- [Mobile & Desktop Development](#mobile--desktop-development) (14)
 - [Other Projects](#other-projects) (15)
 - [SEO & Marketing](#seo--marketing) (1)
 - [Security & Privacy](#security--privacy) (7)
@@ -144,7 +144,8 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 
 ## Mobile & Desktop Development
 
-- [ardia-browser/ardia](https://github.com/ardia-browser/ardia) — Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
+- [PallavAg/mobile-dive](https://github.com/PallavAg/mobile-dive) — Control your iPhone by voice with Skydive. Standalone iOS app with on-device pairing, live screen sharing and touch control.
+- [ardia-browser/ardia](https://github.com/ardia-browser/ardia) — Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.
 - [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) — Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.
 - [kamillobinski/thock](https://github.com/kamillobinski/thock) — THOCK your mac keyboard
 - [sindresorhus/KeyboardShortcuts](https://github.com/sindresorhus/KeyboardShortcuts) — ⌨️ Add user-customizable global keyboard shortcuts (hotkeys) to your macOS app in minutes

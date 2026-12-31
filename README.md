@@ -4,7 +4,7 @@ An automated, categorized list of my GitHub stars.
 
 This repository uses a GitHub Action to run a Python script daily. The script fetches all my starred repositories and categorizes them by topic, automatically updating this README.
 
-> **157** starred repositories across **13** categories — last updated on **December 30, 2026 at 08:49 UTC**
+> **158** starred repositories across **13** categories — last updated on **December 31, 2026 at 08:48 UTC**
 
 ---
 
@@ -16,7 +16,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 - [Developer Tools](#developer-tools) (8)
 - [Frontend & UI](#frontend--ui) (26)
 - [Guides, Books & Resources](#guides-books--resources) (4)
-- [Machine Learning & AI](#machine-learning--ai) (50)
+- [Machine Learning & AI](#machine-learning--ai) (51)
 - [Mobile & Desktop Development](#mobile--desktop-development) (14)
 - [Other Projects](#other-projects) (15)
 - [SEO & Marketing](#seo--marketing) (1)
@@ -91,6 +91,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 
 ## Machine Learning & AI
 
+- [nowork-studio/awesome-ai-startups](https://github.com/nowork-studio/awesome-ai-startups) — A curated list of indie-built AI startups — bootstrapped, pre-seed, and angel-funded products only.
 - [1276486/ZERO-X-Bypass-Jailbreak](https://github.com/1276486/ZERO-X-Bypass-Jailbreak) — ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / Doubao. One-click instruction injection · AI jailbreak · prompt injection · LLM security · EDR bypass · shellcode · webshell · reverse engineering · pentest · red team · Windows. | 交流群：1群 764635322 · 2群 1129853613 · 3群 1102892555
 - [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) — Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.
 - [open-pencil/open-pencil](https://github.com/open-pencil/open-pencil) — AI-native design editor. Open-source Figma alternative.

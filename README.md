@@ -4,7 +4,7 @@ An automated, categorized list of my GitHub stars.
 
 This repository uses a GitHub Action to run a Python script daily. The script fetches all my starred repositories and categorizes them by topic, automatically updating this README.
 
-> **158** starred repositories across **13** categories — last updated on **January 01, 2027 at 09:01 UTC**
+> **158** starred repositories across **13** categories — last updated on **January 02, 2027 at 08:40 UTC**
 
 ---
 
@@ -110,7 +110,7 @@ This repository uses a GitHub Action to run a Python script daily. The script fe
 - [agentskills/agentskills](https://github.com/agentskills/agentskills) — Specification and documentation for Agent Skills
 - [adamlyttleapps/claude-skill-aso-appstore-screenshots](https://github.com/adamlyttleapps/claude-skill-aso-appstore-screenshots) — No description provided.
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [matteocelani/quock](https://github.com/matteocelani/quock) — Native iOS & Android client for Ollama Cloud — streaming chat, image & file attachments, and web search
+- [matteocelani/quock](https://github.com/matteocelani/quock) — Private AI on your devices. Run small models locally, offline and with no account, or use Ollama Cloud for bigger ones. Native and open source.
 - [palmier-io/palmier-pro](https://github.com/palmier-io/palmier-pro) — macOS video editor built for AI
 - [diffusionstudio/lottie](https://github.com/diffusionstudio/lottie) — Generate production-ready Lottie animations with Claude Code or Codex
 - [taylorwilsdon/google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) — Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search & Drive with AI - Comprehensive Google Workspace MCP Server & CLI Tool
